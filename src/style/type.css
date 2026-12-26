@@ -1,0 +1,43 @@
+/* Redaction */
+
+@font-face {
+    font-family: "Redaction";
+    font-style: normal;
+    font-weight: 400;
+    src: url('/src/fonts/Redaction-Regular.woff2') format('woff2')
+}
+
+@font-face {
+    font-family: 'Redaction';
+    font-style: italic;
+    font-weight: 400;
+    src: url('/src/fonts/Redaction-Italic.woff2') format('woff2')
+}
+
+@font-face {
+    font-family: 'Redaction';
+    font-style: bold;
+    font-weight: 400;
+    src: url('/src/fonts/Redaction-Bold.woff2') format('woff2')
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: regular;
+    font-weight: 400;
+    src: url('/src/fonts/JetBrainsMono-Regular.woff2') format('woff2')
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: italic;
+    font-weight: 400;
+    src: url('/src/fonts/JetBrainsMono-Italic.woff2') format('woff2')
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: bold;
+    font-weight: 400;
+    src: url('/src/fonts/JetBrainsMono-Bold.woff2') format('woff2')
+}

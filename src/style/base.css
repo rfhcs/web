@@ -1,0 +1,5 @@
+:root {
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'Helvetica Neue', sans-serif;
+    --font-serif: 'Redaction', ui-serif, serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}

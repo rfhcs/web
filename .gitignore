@@ -1,0 +1,6 @@
+# Generated artifacts
+_site/
+node_modules/
+
+# I hate macOS
+.DS_Store
