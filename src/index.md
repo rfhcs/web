@@ -12,7 +12,7 @@ links:
 
 <style>
     .links{
-        padding-right: var(--s2);
+        padding-right: var(--s0);
         }
     h1 {
         font-size: var(--s3);
@@ -23,8 +23,10 @@ links:
 
 *graduate student studying computer science at the university of colorado boulder.*
 
-<div>
+<section>
 {%- for link in links %}
-<a href="{{ link.url }}" rel="external nofollow" target="_blank" class="links">{{ link.name }}</a>
+<span class="links">
+<a href="{{ link.url }}" rel="external nofollow" target="_blank">{{ link.name }}</a>
+</span>
 {%- endfor %}
-</div>
+</section>
