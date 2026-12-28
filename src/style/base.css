@@ -3,6 +3,13 @@
     --font-sans: 'Geist', 'Optician', system-ui, -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'Helvetica Neue', sans-serif;
     --font-serif: 'Redaction', ui-serif, serif;
     --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --font-display: 'Redaction', var(--font-serif);
+
+    --focus-ring-color: var(--color-accent);
+    --focus-ring-offset: calc(1.6 * var(--hairline));
+    --focus-ring-style: solid;
+    --focus-ring-width: calc(1.6 * var(--hairline));
+
 
     --ratio: 1.2;
     --s-6: calc(1rem * pow(var(--ratio), -6));
@@ -25,23 +32,50 @@
     --s11: calc(1rem * pow(var(--ratio), 11));
 
     --content-width: min(48rem, 100%);
+    --hairline: max(0.0625rem, 1px);
+    --outline: var(var(--hairline)) solid var(--color-accent);
+    --rounded: calc(infinity * 1px);
+
+    --safe-padding-top: env(safe-area-inset-top, 0);
+    --safe-padding-bottom: env(safe-area-inset-bottom, 0);
+    --safe-padding-left: max(env(safe-area-inset-left, 0), var(--s3));
+    --safe-padding-right: max(env(safe-area-inset-right, 0), var(--s3));
+
+    ::selection {
+      background-color: var(--color-selection);
+    }
+
+    :focus {
+      outline-color: var(--focus-ring-color);
+      outline-offset: var(--focus-ring-offset);
+      outline-style: var(--focus-ring-style);
+      outline-width: var(--focus-ring-width);
+    }
+
+    html {
+      background: var(--color-bg);
+      font-family: var(--font-sans);
+      font-size: clamp(100%, 5vw, 130%);
+      font-weight: 400;
+      color: var(--color-text);
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      line-height: 1.15;
+    }
+
+    a {
+      border-radius: 0.3em;
+      color: var(--color-links);
+      text-decoration-color: var(--color-accent);
+      text-decoration-line: underline;
+      text-decoration-style: solid;
+      text-underline-offset: 0;
+    }
   }
-}
-
-
-
-html {
-  background: var(--color-bg);
-  font-family: var(--font-sans);
-  font-size: clamp(100%, 5vw, 130%);
-  font-weight: 400;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  line-height: 1.15;
 }

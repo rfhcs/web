@@ -1,4 +1,10 @@
 :root {
-  /* light-dark(color1, color2) */
-  --color-bg: oklch(0.9851 0 0);
+  --color-bg: light-dark(oklch(0.968 0.0114 84.58), oklch(0.2408 0.0049 219.67));
+  --color-fg: light-dark(oklch(0.9885 0.0057 84.57), oklch(0.2768 0 0));
+
+  --color-text: light-dark(oklch(0.3441 0.0066 48.52), oklch(0.8941 0.0566 89.24));
+  --color-muted: light-dark(oklch(0.4818 0.0181 61.04), oklch(0.6903 0.0346 76.31));
+  --color-accent: light-dark(oklch(0.6217 0.1707 45.81), oklch(0.7311 0.182 51.69));
+  --color-links: light-dark(oklch(0.5126 0.1616 39.3), oklch(0.7311 0.182 51.69));
+  --color-selection: oklch(from var(--color-text) l c h / 20%);
 }

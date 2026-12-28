@@ -1,5 +1,5 @@
 ---
-title: "@rey"
+title: "rey stone"
 layout: home.njk
 links:
     - name: linkedin
@@ -12,18 +12,19 @@ links:
 
 <style>
     .links{
-        padding-right: var(--s1);
+        padding-right: var(--s2);
         }
+    h1 {
+        font-size: var(--s3);
+    }
 </style>
 
-# **Rey Stone**
+# rey stone
 
-*graduate student of computer science at the University of Colorado Boulder.*
+*graduate student studying computer science at the university of colorado boulder.*
 
 <div>
 {%- for link in links %}
-<span class="links">
-    <a href="{{ link.url }}" rel="external nofollow" target="_blank">{{ link.name }}</a>
-</span>
+<a href="{{ link.url }}" rel="external nofollow" target="_blank" class="links">{{ link.name }}</a>
 {%- endfor %}
 </div>
