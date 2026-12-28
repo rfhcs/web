@@ -3,15 +3,21 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>{{ title or metadata.title }}</title>
-    <meta name="description" content="{{ description or metadata.description }}">
+    <link rel="preload" href="/style/base.css" as="style">
+    <link rel="preload" href="/style/colors.css" as="style">
+    <link rel="preload" href="/style/type.css" as="style">
+    <link rel="preload" href="/fonts/Redaction-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style/styles.css">
 
-    <link rel="preload" href="/src/style/base.css" as="style" crossorigin>
-    <link rel="preload" href="/src/style/type.css" as="style" crossorigin>
-    <link rel="preload" href="/src/style/styles.css" as="style" crossorigin>
-    <link rel="preload" href="/src/fonts/Redaction-Regular.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" media="all" href="/src/style/styles.css">
+    <meta name="description" content="{{ description or metadata.description }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ page.url }}">
+    <meta property="og:site_name" content="Rey Stone">
+    <meta property="og:title" content="{{ title or metadata.title }}">
+    <meta property="og:description" content="{{ description or metadata.description }}">
+
 </head>
 
 <body>

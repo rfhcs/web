@@ -1,0 +1,38 @@
+---
+layout: main.njk
+---
+
+<style>
+    @layer template {
+        .landing {
+            margin-inline: auto;
+            max-inline-size: var(--content-width);
+        }
+
+        .hello {
+            font-family: var(--font-serif);
+            font-size: var(--s0);
+            display: flex;
+            line-height: 1.5;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 100vh;
+        }
+
+        h1 {
+            font-size: var(--s3)
+        }
+
+        .links {
+            padding-right: 10rem;
+        }
+
+    }
+</style>
+
+<section class="hello" id="main">
+    <div class="landing">
+        {{ content }}
+    </div>
+</section>

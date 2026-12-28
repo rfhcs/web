@@ -1,9 +1,29 @@
 ---
-title: Help
-layout: main.njk
+title: "@rey"
+layout: home.njk
+links:
+    - name: linkedin
+      url: https://linkedin.com/in/rfhcs
+    - name: github
+      url: https://github.com/rfhcs
+    - name: resume
+      url: /docs/resume.pdf
 ---
 
+<style>
+    .links{
+        padding-right: var(--s1);
+        }
+</style>
 
-The start of something.
+# **Rey Stone**
 
-I received my Bachelors of Arts in Computer Science at the University of Colorado Boulder and working towards my master's degree at the same institution.
+*graduate student of computer science at the University of Colorado Boulder.*
+
+<div>
+{%- for link in links %}
+<span class="links">
+    <a href="{{ link.url }}" rel="external nofollow" target="_blank">{{ link.name }}</a>
+</span>
+{%- endfor %}
+</div>

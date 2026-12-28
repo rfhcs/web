@@ -2,6 +2,6 @@ export default {
     name: "Rey Stone",
     url: "reyhstone.com",
     language: "en",
-    title: "at rey",
+    title: "rey stone",
     description: "left intentionally blank as an exercise to the reader's own imagination.",
 }
