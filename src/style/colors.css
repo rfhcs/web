@@ -1,0 +1,4 @@
+:root {
+  /* light-dark(color1, color2) */
+  --color-bg: oklch(0.9851 0 0);
+}

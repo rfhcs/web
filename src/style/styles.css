@@ -1,4 +1,6 @@
 @import url('base.css') layer(base);
+@import url('colors.css') layer(colors);
+@import url('remedy.css') layer(remedy);
 @import url('type.css') layer(type);
 
 @layer template;

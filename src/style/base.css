@@ -1,5 +1,47 @@
-:root {
-    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'Helvetica Neue', sans-serif;
+@media screen {
+  :root {
+    --font-sans: 'Geist', 'Optician', system-ui, -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'Helvetica Neue', sans-serif;
     --font-serif: 'Redaction', ui-serif, serif;
     --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+    --ratio: 1.2;
+    --s-6: calc(1rem * pow(var(--ratio), -6));
+    --s-5: calc(1rem * pow(var(--ratio), -5));
+    --s-4: calc(1rem * pow(var(--ratio), -4));
+    --s-3: calc(1rem * pow(var(--ratio), -3));
+    --s-2: calc(1rem * pow(var(--ratio), -2));
+    --s-1: calc(1rem * pow(var(--ratio), -1));
+    --s0: 1rem;
+    --s1: calc(1rem * pow(var(--ratio), 1));
+    --s2: calc(1rem * pow(var(--ratio), 2));
+    --s3: calc(1rem * pow(var(--ratio), 3));
+    --s4: calc(1rem * pow(var(--ratio), 4));
+    --s5: calc(1rem * pow(var(--ratio), 5));
+    --s6: calc(1rem * pow(var(--ratio), 6));
+    --s7: calc(1rem * pow(var(--ratio), 7));
+    --s8: calc(1rem * pow(var(--ratio), 8));
+    --s9: calc(1rem * pow(var(--ratio), 9));
+    --s10: calc(1rem * pow(var(--ratio), 10));
+    --s11: calc(1rem * pow(var(--ratio), 11));
+
+    --content-width: min(48rem, 100%);
+  }
+}
+
+
+
+html {
+  background: var(--color-bg);
+  font-family: var(--font-sans);
+  font-size: clamp(100%, 5vw, 130%);
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.15;
 }
