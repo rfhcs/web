@@ -1,6 +1,6 @@
 @media screen {
   :root {
-    --font-sans: 'Geist', 'Optician', system-ui, -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'Helvetica Neue', sans-serif;
+    --font-sans: 'IBM Plex Sans', 'Optician', system-ui, -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'Helvetica Neue', sans-serif;
     --font-serif: 'Redaction', ui-serif, serif;
     --font-mono: 'JetBrains Mono', ui-monospace, monospace;
     --font-display: 'Redaction', var(--font-serif);

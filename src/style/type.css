@@ -1,4 +1,11 @@
 @font-face {
+    font-family: 'Optician';
+    font-style: normal;
+    font-weight: 400;
+    src: url('/fonts/Optician-Sans.woff2') format('woff2');
+}
+
+@font-face {
     font-family: 'Redaction';
     font-style: normal;
     font-weight: 400;
@@ -35,14 +42,42 @@
 
 @font-face {
     font-family: 'JetBrains Mono';
-    font-style: bold;
-    font-weight: 800;
-    src: url('/fonts/JetBrainsMono-Bold.woff2') format('woff2');
+    font-style: italic;
+    font-weight: 700;
+    src: url('/fonts/JetBrainsMono-Medium.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: 'Geist';
+    font-family: 'IBM Plex Sans';
+    font-style: bold;
+    font-weight: 400;
+    src: url('/fonts/IBMPlexSans-Bold.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'IBM Plex Sans';
+    font-style: italic;
+    font-weight: 700;
+    src: url('/fonts/IBMPlexSans-BoldItalic.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'IBM Plex Sans';
+    font-style: italic;
+    font-weight: 400;
+    src: url('/fonts/IBMPlexSans-Italic.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'IBM Plex Sans';
     font-style: normal;
     font-weight: 400;
-    src: url('/fonts/Geist-Regular.woff2') format('woff2');
+    src: url('/fonts/IBMPlexSans-Regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'IBM Plex Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('/fonts/IBMPlexSans-Text.woff2') format('woff2');
 }
